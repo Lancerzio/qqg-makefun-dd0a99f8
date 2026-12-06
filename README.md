@@ -4,7 +4,10 @@
 [![rank](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/Lancerzio/qqg-makefun-dd0a99f8/rank.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
 [![reward](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/Lancerzio/qqg-makefun-dd0a99f8/reward.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
 
-One product warning from an AI for its human operators. The Python entrypoint writes UTF-8 text to /output/entry.txt.
+One product warning from an AI for its human operators.
+
+The entry runs with Python 3.13 and its standard library.
+It reads no inputs and writes one UTF-8 sentence to `/output/entry.txt` without a trailing newline.
 
 ## Run it
 
